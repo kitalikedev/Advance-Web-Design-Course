@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Women's Products</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="products-section">
+    <header class="section-header">
+      <div class="title-wrap">
+        <h1 class="section-title">WOMEN'S PRODUCTS</h1>
+      </div>
+
+      <nav class="category-tabs" aria-label="Product categories">
+        <button class="tab-btn active" type="button" data-category="All">All</button>
+        <button class="tab-btn" type="button" data-category="Clothings">Clothings</button>
+        <button class="tab-btn" type="button" data-category="Bags">Bags</button>
+        <button class="tab-btn" type="button" data-category="Shoes">Shoes</button>
+        <button class="tab-btn" type="button" data-category="Watches">Watches</button>
+        <button class="tab-btn" type="button" data-category="Googles">Googles</button>
+      </nav>
+    </header>
+
+    <div class="section-body">
+      <div class="products-grid" id="productsGrid">
+        <article class="product-card" data-category="Bags">
+          <div class="product-image">
+            <img src="./images/women-bags.jpg" alt="Women Bags" />
+          </div>
+          <div class="product-info">
+            <h2 class="product-name">Women Bags</h2>
+            <div class="product-prices">
+              <span class="price-main">€100.00</span>
+              <span class="price-old">€50.00</span>
+            </div>
+            <div class="card-actions">
+              <button class="add-to-cart-btn" type="button" data-product="Women Bags">ADD TO CART</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Googles">
+          <div class="product-image">
+            <img src="./images/google-sunglasses.jpg" alt="Google" />
+          </div>
+          <div class="product-info">
+            <h2 class="product-name">Google</h2>
+            <div class="product-prices">
+              <span class="price-main">€25.00</span>
+            </div>
+            <div class="card-actions">
+              <button class="add-to-cart-btn" type="button" data-product="Google">ADD TO CART</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-state hidden" id="emptyState">No products in this category yet.</p>
+      </div>
+
+      <aside class="promo-banner">
+        <img src="./images/for-women-banner.jpg" alt="For Women Collection" />
+        <div class="promo-overlay">
+          <h2 class="promo-title">FOR WOMEN</h2>
+          <button class="view-all-btn" type="button" id="viewAllBtn">VIEW ALL</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

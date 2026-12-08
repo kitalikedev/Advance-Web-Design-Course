@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Dependencies & Build outputs (for future weeks)
+node_modules/
+dist/
+build/
+.cache/
+
+# Environment & Logs
+.env
+.env.*
+*.log
