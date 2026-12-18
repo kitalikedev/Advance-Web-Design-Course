@@ -7,6 +7,7 @@ Repository lưu trữ bài tập thực hành theo từng tuần. Mỗi tuần �
 | Tuần | Thư mục | Nội dung |
 | --- | --- | --- |
 | Tuần 1 | [`week-01/`](./week-01/) | [Bài 1](./week-01/bai-01/) (Women's Products) & [Bài 2](./week-01/bai-02/) (ZËRO - Sản phẩm bán chạy) |
+| Tuần 2 | [`week-02/`](./week-02/) | [Bài 1](./week-02/bai-01/) (My First JavaScript Code), [Bài 2](./week-02/bai-02/) (Lưới hình vuông) & [Bài 3](./week-02/bai-03/) (Lưới ô vuông xen kẽ màu) |
 
 ## Cách chạy bài tập HTML/CSS/JS
 
