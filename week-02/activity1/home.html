@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 1 - Fashion Store</title>
+    <link rel="stylesheet" href="text.css">
+    <script src="text.js"></script>
+</head>
+
+<body>
+    <h1>New Product</h1>
+    <hr>
+    <div class="section">
+        <form id="frm">
+            <p>
+                <label>
+                    <span>Product Name</span>
+                    <input type="text" name="pname" id="pname">
+                </label>
+            </p>
+            <p>
+                <label>
+                    <span>Product Quantity</span>
+                    <input type="text" name="qty" id="qty">
+                </label>
+            </p>
+            <p>
+                <label>
+                    <span>Product Price</span>
+                    <input type="text" name="pri" id="pri">
+                </label>
+            </p>
+            <p class="actions">
+                <button type="button" onclick="add()">Add</button>
+                <button type="button" onclick="cancel()">Cancel</button>
+            </p>
+        </form>
+
+        <table id="tb">
+            <thead id="thead">
+                <tr>
+                    <th>No</th>
+                    <th>Name</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody id="tbody">
+                <tr>
+                    <td>Total</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td id="total">0</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>
