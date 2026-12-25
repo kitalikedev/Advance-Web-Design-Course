@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BANG DIEM CUA EM</title>
+  <style>
+    .container {
+      width: 600px;
+      margin: 40px auto;
+      padding: 15px 25px 25px;
+      background-color: #a6a6a6;
+      border: 2px solid red;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2f5597;
+      margin-top: 0;
+    }
+
+    #input {
+      margin-bottom: 12px;
+    }
+
+    #input span {
+      display: inline-block;
+      width: 100px;
+    }
+
+    #display {
+      font-size: 32px;
+      margin: 15px 0;
+    }
+
+    .buttons {
+      text-align: center;
+    }
+
+    .buttons input {
+      padding: 5px 15px;
+      margin: 0 20px;
+      font-size: 16px;
+    }
+  </style>
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <h1>BANG DIEM CUA EM</h1>
+    <div id="input">
+      <span>Semester1:</span>
+      <input type="text" name="inputa" id="text_1" size="40px" />
+    </div>
+    <div id="input">
+      <span>Semester2:</span>
+      <input type="text" name="inputa" id="text_2" size="40px" />
+    </div>
+    <div id="input">
+      <span>Year:</span>
+      <select style="width: 50px; color: red" id="select">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+      </select>
+    </div>
+    <div id="input">
+      <span>Summarise:</span>
+      <input type="text" name="result" id="result" size="40" disabled="true" />
+    </div>
+    <div id="input">
+      <p id="display"></p>
+    </div>
+    <div class="buttons">
+      <input type="button" name="ok" id="ok" value="OK" onclick="myFunction1()" />
+      <input type="button" name="cancel" id="cancel" value="Cancel" onclick="myFunction2()" />
+    </div>
+  </div>
+</body>
+
+</html>
